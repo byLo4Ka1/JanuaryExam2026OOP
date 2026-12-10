@@ -28,7 +28,7 @@ namespace JanuaryExam2026
         {
             return $"Robot Name: {RobotName}\n" +
                    $"Power Capacity (kWh): {PowerCapcitykWH}\n" +
-                   $"Current Power (kWH): {CurrentPowerkWH}" +
+                   $"Current Power (kWH): {CurrentPowerkWH}\n" +
                    $"Battery Precentage: {GetBatteryPrecentage():F2}%";
         }
 
