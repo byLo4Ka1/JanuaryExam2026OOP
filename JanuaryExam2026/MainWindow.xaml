@@ -14,9 +14,9 @@
         <materialDesign:ColorZone Mode="PrimaryMid" DockPanel.Dock="Top">
 
             <UniformGrid Rows="1">
-                <TextBlock Text="Filter" Margin="10" FontSize="24"/>
-                <TextBlock Text="Robot List" Margin="10" FontSize="24"/>
-                <TextBlock Text="Robot Details" Margin="10" FontSize="24"/>
+                <TextBlock Text="Filter" Margin="10" FontSize="24" HorizontalAlignment="Center"/>
+                <TextBlock Text="Robot List" Margin="10" FontSize="24"  HorizontalAlignment="Center"/>
+                <TextBlock Text="Robot Details" Margin="10" FontSize="24"  HorizontalAlignment="Center"/>
             </UniformGrid>
             
         </materialDesign:ColorZone>
@@ -29,8 +29,8 @@
                 <Grid>
 
                     <Grid.ColumnDefinitions>
-                        <ColumnDefinition Width="60*"/>
-                        <ColumnDefinition Width="40*"/>
+                        <ColumnDefinition Width="65*"/>
+                        <ColumnDefinition Width="35*"/>
                     </Grid.ColumnDefinitions>
 
                     <Grid.RowDefinitions>
@@ -39,13 +39,13 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
-                    <RadioButton Grid.Column="0" Grid.Row="0" Content="All Robots"/>
+                    <RadioButton Grid.Column="0" Grid.Row="0" Content="All Robots" FontSize="16"/>
                     <materialDesign:PackIcon Kind="Robot" Grid.Column="1" Grid.Row="0" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <RadioButton Grid.Column="0" Grid.Row="1" Content="HouseHold Robots"/>
+                    <RadioButton Grid.Column="0" Grid.Row="1" Content="HouseHold Robots" FontSize="16"/>
                     <materialDesign:PackIcon Kind="RobotVacuum" Grid.Column="1" Grid.Row="1" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <RadioButton Grid.Column="0" Grid.Row="2" Content="Delivery Robots"/>
+                    <RadioButton Grid.Column="0" Grid.Row="2" Content="Delivery Robots" FontSize="16"/>
                     <materialDesign:PackIcon Kind="TruckDelivery" Grid.Column="1" Grid.Row="2" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
                 </Grid>
