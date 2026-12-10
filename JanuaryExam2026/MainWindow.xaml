@@ -39,13 +39,26 @@
                         <RowDefinition Height="*"/>
                     </Grid.RowDefinitions>
 
-                    <RadioButton Grid.Column="0" Grid.Row="0" Content="All Robots" FontSize="16"/>
+                    <RadioButton x:Name="rbAllRobots"
+                                 Grid.Column="0" Grid.Row="0" 
+                                 Content="All Robots" 
+                                 FontSize="16"
+                                 GroupName="RobotFilter"
+                                 Checked="FilterRobots"/>
                     <materialDesign:PackIcon Kind="Robot" Grid.Column="1" Grid.Row="0" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <RadioButton Grid.Column="0" Grid.Row="1" Content="HouseHold Robots" FontSize="16"/>
+                    <RadioButton Grid.Column="0" Grid.Row="1" 
+                                 Content="HouseHold Robots"
+                                 FontSize="16"
+                                 GroupName="RobotFilter"
+                                 Checked="FilterRobots"/>
                     <materialDesign:PackIcon Kind="RobotVacuum" Grid.Column="1" Grid.Row="1" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
-                    <RadioButton Grid.Column="0" Grid.Row="2" Content="Delivery Robots" FontSize="16"/>
+                    <RadioButton Grid.Column="0" Grid.Row="2" 
+                                 Content="Delivery Robots" 
+                                 FontSize="16"
+                                 GroupName="RobotFilter"
+                                 Checked="FilterRobots"/>
                     <materialDesign:PackIcon Kind="TruckDelivery" Grid.Column="1" Grid.Row="2" Width="50" Height="50" HorizontalAlignment="Center" VerticalAlignment="Center"/>
 
                 </Grid>
@@ -63,7 +76,7 @@
             <materialDesign:Card>
                 <DockPanel Margin="10">
 
-                    <Button DockPanel.Dock="Bottom" Content="Charge" Width="125"/>
+                    <Button x:Name="btnCharge"  DockPanel.Dock="Bottom" Content="Charge" Width="125" Click="btnCharge_Click"/>
 
                     <TextBlock x:Name="tblkRobotDetails" Margin="10"/>
                 </DockPanel>

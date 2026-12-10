@@ -8,7 +8,7 @@ namespace JanuaryExam2026
     {
         Cleaning,
         Cooking,
-        Laungry,
+        Laundry,
         Gardening,
         ChildCare
     }
