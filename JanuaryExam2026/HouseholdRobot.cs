@@ -21,7 +21,8 @@ namespace JanuaryExam2026
         public HouseholdRobot(string name, double powerCapacity) : base(name, powerCapacity)
         {
             Skills = new List<HouseholdSkill>();
-            Skills.Add(HouseholdSkill.Cleaning);
+            //Skills.Add(HouseholdSkill.Cleaning);
+            DownloadSkill(HouseholdSkill.Cleaning);
         }
 
         public override string DescribeRobot()
@@ -35,6 +36,35 @@ namespace JanuaryExam2026
             robotDescription.Append(DisplayBatteryInformation());
 
             return robotDescription.ToString();
+        }
+
+        public string DownloadSkill(HouseholdSkill skill)
+        {
+            //check if the skill is already in the list
+            bool skillExists = false;
+
+            foreach(HouseholdSkill existingskill in Skills)
+            {
+                if(existingskill.Equals(skill))
+                {
+                    skillExists = true;
+                    break;
+                }
+
+            }
+
+            //if skill exists, return a meassage indicating the skill is already download
+
+            if(skillExists)
+            {
+                return $"Skill '{skill}' is already downloaded";
+            }
+
+            else
+            {
+                Skills.Add(skill);
+                return $"Skill '{skill}' has been successfully downloaded";
+            }
         }
     }
 }
